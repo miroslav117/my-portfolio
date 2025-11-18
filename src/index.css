@@ -1,0 +1,33 @@
+/* src/index.css */
+:root {
+  --primary: #3B82F6;
+  --secondary: #8B5CF6;
+  --dark: #0F172A;
+  --light: #F8FAFC;
+}
+
+/* Styles personnalisés */
+.custom-bg-dark {
+  background-color: var(--dark) !important;
+}
+
+.custom-bg-gradient {
+  background: linear-gradient(135deg, #0F172A 0%, #F8FAFC 100%) !important;
+}
+
+.text-primary-custom {
+  color: var(--primary) !important;
+}
+
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
